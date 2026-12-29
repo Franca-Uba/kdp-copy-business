@@ -1,6 +1,6 @@
 # Kettle & Crayon
 
-**A team of AI agents and automated checks that takes a colouring book from idea to marketing, with a person making the final call.**
+**A team of AI agents that helps run a colouring-book business, from the first idea to the marketing. Their work is checked along the way, and a person makes the final call.**
 
 ![The workflow page of the live dashboard](docs/images/workflow.png)
 
