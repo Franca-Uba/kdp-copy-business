@@ -1,0 +1,217 @@
+{
+  "_note": "One entry per book. amazon_url stays null until the book is live on Amazon; the publish step fills it in (python tools/agents/g6_brand_site.py set-amazon-url <slug> <url>). No medical claims in any copy. AK-96: cover images come only from the published cover (sync-cover); samples are the book's boldest pages (pick-samples); price shows only for a live book; reviews must be real, each with its Amazon source_url. signup.provider is 'mailto' (works today) or 'kit' with form_action from Kit's free plan.",
+  "pinterest_verify": "a285ae08a7cf60dfc6d4e7eae04af0dd",
+  "books": [
+    {
+      "slug": "cottagecore-kitchen",
+      "title": "Cottagecore Kitchen",
+      "subtitle": "A year of cozy scenes: a bold and easy coloring book for adults and seniors",
+      "blurb": [
+        "Spend a year in one cottage kitchen. The scenes follow a single stone kitchen from spring seed trays to a snowy midwinter night.",
+        "Every page is drawn in bold, simple lines with large open shapes, so it is easy to fill with markers, gel pens or pencils. A small tabby cat hides in each scene.",
+        "Pages are printed on one side only, so bolder markers won't spoil the next picture."
+      ],
+      "details": [
+        "52 bold & easy designs",
+        "8.5 x 11 in paperback",
+        "Single-sided pages",
+        "For adults, seniors and beginners"
+      ],
+      "cover": {
+        "src": "img/cottagecore-kitchen/cover.jpg",
+        "small": "img/cottagecore-kitchen/cover-small.jpg",
+        "w": 1000,
+        "h": 1294,
+        "alt": "Cover of Cottagecore Kitchen, 52 Bold & Easy Designs: an orange teapot with a heart pattern, a jar of jam, a loaf of bread, lavender and daisies.",
+        "source": "out/cottagecore-kitchen/cover/cover-final-option-C.png",
+        "source_sha256": "91aa3efe5ef8b8a6357a0f0226a9d5fbb04a86545978ee6485cde40c54dbe649",
+        "site_sha256": "6a288d57b56f09971b33faa16e8ebb84036b47c1f14349f36e2b63d970da99e0"
+      },
+      "samples": [
+        {
+          "src": "img/cottagecore-kitchen/page-1.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.84,
+          "alt": "Line-art page: zucchini and tomatoes heaped in a wicker basket, with a tabby cat."
+        },
+        {
+          "src": "img/cottagecore-kitchen/page-2.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.78,
+          "alt": "Line-art page: snowy garden through the window with a bird feeder, with a tabby cat."
+        },
+        {
+          "src": "img/cottagecore-kitchen/page-3.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.52,
+          "alt": "Line-art page: a wooden bread board with a round loaf and a butter dish by the window, with a tabby cat."
+        },
+        {
+          "src": "img/cottagecore-kitchen/page-4.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.48,
+          "alt": "Line-art page: acorns, pinecones and gourds arranged in a long dough bowl, with a tabby cat."
+        }
+      ],
+      "intro_pin": {
+        "id": "kc-intro-cottagecore-kitchen-cover",
+        "released_at": "2026-11-08T12:00:00Z",
+        "title": "Cottagecore Kitchen: a bold and easy coloring book",
+        "text": "A year of cozy kitchen scenes in bold, simple lines. Teapots, fresh bread, jam jars and a little tabby cat on every page. Made for relaxing evenings with markers or pencils."
+      },
+      "amazon_url": "https://www.amazon.com/dp/B0HRDMV7R6",
+      "ai_note": "Cover and page art were made with an AI image model (FLUX.2) and checked by a person before going in the book. The cover lettering was added separately, not by AI.",
+      "free_page": {
+        "pdf": "free/cottagecore-kitchen-free-coloring-page.pdf",
+        "subject": "A gingerbread cottage being iced on the kitchen table",
+        "preview": {
+          "src": "free/cottagecore-kitchen-free-coloring-page.jpg",
+          "w": 800,
+          "h": 1035,
+          "alt": "Free printable line-art coloring page from Cottagecore Kitchen: A gingerbread cottage being iced on the kitchen table"
+        }
+      },
+      "price": "$9.99",
+      "price_note": "US list price on Amazon.com; Amazon may show a different price. Sold and shipped by Amazon.",
+      "tagline": "52 bold & easy designs: a year of cozy kitchen scenes, with a tabby cat hiding in each one.",
+      "reviews": []
+    },
+    {
+      "slug": "toadstool-hollow",
+      "title": "Toadstool Hollow",
+      "subtitle": "Tiny Mushroom Houses and Woodland Neighbors - Bold and Easy Coloring Book for Adults and Seniors with 54 Single-Sided Designs",
+      "blurb": [
+        "Step into Toadstool Hollow, a tiny woodland village tucked under an old oak tree. These 54 cozy scenes visit one doorstep at a time: red-capped mushroom cottages, a snail post office, a beetle bakery, a busy market square and a quiet lily pond, all drawn in bold, simple lines with large open shapes you can finish in one sitting.",
+        "A little snail mail carrier with its satchel is tucked into every picture, waiting to be found.",
+        "Inside you'll find a hedgehog sweeping acorns from a doorstep, a rabbit greengrocer stacking carrots, a frog choir at the water's edge and paper lanterns strung between the toadstools on a summer evening, arranged in four walks around the village."
+      ],
+      "details": [
+        "54 original designs in four chapters: Mushroom Lane, Market Day, Pond and Meadow, and Under the Old Oak",
+        "Thick, bold outlines and low detail, suited to beginners and seniors",
+        "Every design printed single-sided, so markers and gel pens won't spoil the next picture",
+        "Large 8.5 x 11 inch pages, each scene framed on its own page"
+      ],
+      "cover": {
+        "alt": "Cover of Toadstool Hollow: Tiny Mushroom Houses and Woodland Neighbors.",
+        "src": "img/toadstool-hollow/cover.jpg",
+        "small": "img/toadstool-hollow/cover-small.jpg",
+        "w": 1000,
+        "h": 1294,
+        "source": "out/toadstool-hollow/cover/cover-option-B.png",
+        "source_sha256": "a1ca2a0cb3f385f1be121bc5e5f0f1c3cc6102d13bc61b04b96e0703fe1c53ca",
+        "site_sha256": "f491a6adf7e8c634c0270367a4afd12a103a70b5ef2eb9d75d4701d0d153481f"
+      },
+      "samples": [
+        {
+          "src": "img/toadstool-hollow/page-1.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 5.1,
+          "alt": "Line-art page: a frog tailor at a sewing table outside."
+        },
+        {
+          "src": "img/toadstool-hollow/page-2.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.97,
+          "alt": "Line-art page: a crescent moon and stars over the sleeping hollow, in a mossy woodland village, with a small snail carrying a tiny satchel somewhere in the scene."
+        },
+        {
+          "src": "img/toadstool-hollow/page-3.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.83,
+          "alt": "Line-art page: a long feast table under the oak with cakes, pies and a big round loaf, in a mossy woodland village, with a small snail carrying a tiny satchel somewhere in the scene."
+        },
+        {
+          "src": "img/toadstool-hollow/page-4.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.82,
+          "alt": "Line-art page: two little mushroom houses sharing a picket fence and a mossy garden path, in a mossy woodland village, with a small snail carrying a tiny satchel somewhere in the scene."
+        }
+      ],
+      "amazon_url": "https://www.amazon.com/dp/B0HRZZX2TB",
+      "ai_note": "Cover and page art were made with an AI image model and checked by a person before going in the book.",
+      "price": "$9.99",
+      "price_note": "US list price on Amazon.com; Amazon may show a different price. Sold and shipped by Amazon.",
+      "added_by": "g6_golive at go-live (AK-114)",
+      "tagline": "Tiny Mushroom Houses and Woodland Neighbors"
+    },
+    {
+      "slug": "love-letters-at-hearthside-post",
+      "title": "Love Letters at Hearthside Post",
+      "subtitle": "A Cozy Valentine Coloring Book for Adults, Bold and Easy",
+      "blurb": [
+        "Step into Hearthside Post, a cozy village post office where animal postal workers sort cards, bake heart-shaped pastries and deliver bouquets in the weeks before Valentine's Day.",
+        "Follow a small mouse apprentice and one special card from the sorting desk, through the bakery and along the snowy delivery lanes, to the cottage doorstep where it is finally opened.",
+        "This is a book made for adults who like big, friendly shapes. The thick outlines and open spaces make every page easy to color, whether you are picking up crayons for the first time or have colored for years. Cards and labels are left blank, so you can make each one your own."
+      ],
+      "details": [
+        "52 original designs in one story world",
+        "Thick, uniform outlines and low to medium detail",
+        "One framed scene per page, printed single-sided",
+        "Large 8.5 x 11 in trim",
+        "No text inside the pictures"
+      ],
+      "cover": {
+        "alt": "Cover of Love Letters at Hearthside Post: A Cozy Valentine Coloring Book for Adults, Bold and Easy.",
+        "src": "img/love-letters-at-hearthside-post/cover.jpg",
+        "small": "img/love-letters-at-hearthside-post/cover-small.jpg",
+        "w": 1000,
+        "h": 1294,
+        "source": "out/love-letters-at-hearthside-post/cover/cover-option-C.png",
+        "source_sha256": "3ec59278d0c4e7d8ea5c15dab7378bb16518b306243f5ccdc88752ad9d830b8d",
+        "site_sha256": "517590edb6e0d22cd8231b2fa031893f1528952f4752cf2c8d5ed628ec4bc1e8"
+      },
+      "samples": [
+        {
+          "src": "img/love-letters-at-hearthside-post/page-1.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 6.59,
+          "alt": "Line-art page: hearthside post office front with a hear."
+        },
+        {
+          "src": "img/love-letters-at-hearthside-post/page-2.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 5.01,
+          "alt": "Line-art page: a hedgehog sealing envelopes with a wax."
+        },
+        {
+          "src": "img/love-letters-at-hearthside-post/page-3.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.8,
+          "alt": "Line-art page: a little attic bedroom with a sleepy cat."
+        },
+        {
+          "src": "img/love-letters-at-hearthside-post/page-4.jpg",
+          "w": 800,
+          "h": 1067,
+          "stroke": 4.73,
+          "alt": "Line-art page: a round door cottage with a chimney puff."
+        }
+      ],
+      "amazon_url": "https://www.amazon.com/dp/B0HVV57QDG",
+      "ai_note": "Cover and page art were made with an AI image model and checked by a person before going in the book.",
+      "price": "$9.99",
+      "price_note": "US list price on Amazon.com; Amazon may show a different price. Sold and shipped by Amazon.",
+      "added_by": "g6_golive at go-live (AK-114)",
+      "tagline": "A Cozy Valentine Coloring Book for Adults, Bold and Easy"
+    }
+  ],
+  "signup": {
+    "provider": "mailto"
+  },
+  "maker": [
+    "Kettle & Crayon is a tiny independent publisher. We started it because most \"easy\" coloring books still fill the page with tiny, fiddly detail.",
+    "Our pages are the opposite: thick lines, big open shapes and homely scenes you can finish in an evening, with a small tabby cat hiding in each one.",
+    "A person checks every page before a book goes on sale. The line art is made with an AI image model, and we tell you that up front."
+  ]
+}

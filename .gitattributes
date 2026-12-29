@@ -1,0 +1,2 @@
+data/worklog.jsonl merge=union
+*.cmd text eol=crlf

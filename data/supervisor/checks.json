@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "note": "Declarative checks. kind is one of: fresh, volume_at_least, skip_rate_below, config_within_observed, equal_between, absent, replay_yields. mode 'shadow' = runs and logs but never alerts or acts; it becomes 'live' only after it has failed on its incident's replay (data/supervisor/proofs.json) and been quiet for 3 days. when = run (every 10 min) | preflight (daily and after merges) | both.",
+  "checks": [
+    {"id": "ai-skip-rate", "kind": "skip_rate_below", "mode": "live", "when": "run", "incident": "INC-03", "severity": "high",
+     "title": "An AI agent is skipping most of its runs",
+     "params": {"file": "data/ai_usage.jsonl", "time_field": "at", "group": "agent_id", "field": "status",
+                "bad": ["low_memory", "capped", "unavailable", "off"], "window_h": 24, "recent_h": 12, "max_pct": 20, "min_runs": 5}},
+    {"id": "ai-floor-vs-observed", "kind": "config_within_observed", "mode": "live", "when": "preflight", "incident": "INC-03", "severity": "high",
+     "title": "The AI memory floor is higher than this laptop usually has free",
+     "params": {"config": "data/ai_config.json", "key": "min_free_mb", "default": 750, "observed": "data/ai_usage.jsonl",
+                "field": "free_mb_before", "time_field": "at", "window_h": 72, "percentile": 75, "min_samples": 8}},
+    {"id": "kdp-link-unwrap", "kind": "replay_yields", "mode": "live", "when": "preflight", "incident": "INC-08", "severity": "high",
+     "title": "The email agent can no longer read the Amazon link in KDP's 'your book is live' email",
+     "params": {"replay": "amazon_redirect"}},
+    {"id": "secrets-in-logs", "kind": "absent", "mode": "shadow", "when": "preflight", "incident": null, "severity": "high",
+     "title": "A key-shaped string is sitting in a log file", "since": "2026-11-13",
+     "params": {"glob": "out/*.log", "pattern": "SECRET"}},
+    {"id": "book-factory-stopped", "kind": "absent", "mode": "live", "when": "run", "incident": null, "severity": "high",
+     "title": "A book in the factory has stopped on a failed stage (it will not move until someone fixes it)", "since": "2026-11-14",
+     "params": {"glob": "out/*/factory.json", "pattern": "\"status\":\\s*\"failed\""}}
+  ]
+}

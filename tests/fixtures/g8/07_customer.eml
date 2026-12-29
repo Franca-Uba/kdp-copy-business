@@ -1,0 +1,10 @@
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@yahoo.com;
+       dmarc=pass (p=REJECT) header.from=yahoo.com
+From: Maria Lopez <maria.lopez@yahoo.com>
+Subject: Printing question
+Date: Thu, 12 Nov 2026 18:00:00 +0000
+Message-ID: <cust1@yahoo.com>
+Content-Type: text/plain; charset=UTF-8
+
+Hello, I bought Cottagecore Kitchen for my mum. Do markers bleed through the pages? Thanks, Maria

@@ -1,0 +1,11 @@
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@amazon.com header.s=rjt5 header.b=AbCdEf12;
+       spf=pass (google.com: domain of 0100019a-bounces@amazonses.com designates 54.240.8.1 as permitted sender) smtp.mailfrom=0100019a-bounces@amazonses.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=amazon.com
+From: Kindle Direct Publishing <kdp-no-reply@amazon.com>
+Subject: Your paperback is live
+Date: Thu, 12 Nov 2026 20:00:00 +0000
+Message-ID: <live2@email.amazonses.com>
+Content-Type: text/plain; charset=UTF-8
+
+Your paperback Cottagecore Kitchen is now available on Amazon. Visit your Bookshelf for details.

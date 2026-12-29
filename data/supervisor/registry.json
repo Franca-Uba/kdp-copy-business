@@ -1,0 +1,467 @@
+{
+ "version": 1,
+ "ticket": "AK-77",
+ "note": "The fleet as the Supervisor expects it. One entry per scheduled task: how long it may go without proof of a run (max_gap_h, the dead-man's switch), where that proof is (evidence: a log file's last change or a state file's last_run; any one is enough), whether it may be re-run automatically (rerun: safe | never | ask), whether the business can't run without it (critical: never paused), and the installer that sets its standard settings. A new scheduled task or agent must be added here; one that is missing is reported. agents (AK-82, optional): the agent ids this task runs EVERY time, when they are not already named under evidence; the dashboard uses it to say whether each is on time, late or stopped.",
+ "rerun_classes": {
+  "safe": "Running it twice does no harm: it only reads, or it skips work already done.",
+  "never": "It posts, emails, spends an allowance or calls a scarce API. Never re-run without proof the first run did nothing.",
+  "ask": "Not yet classified. Treated as 'never' until someone decides."
+ },
+ "tasks": {
+  "KDP Truth Auditor": {
+   "max_gap_h": 1,
+   "evidence": [
+    {
+     "state": "g0_truth_auditor"
+    },
+    {
+     "file": "out/truth_auditor.log"
+    }
+   ],
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_truth_auditor.ps1"
+  },
+  "KDP Supervisor": {
+   "max_gap_h": 1,
+   "evidence": [
+    {
+     "state": "g0_supervisor"
+    }
+   ],
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_supervisor.ps1"
+  },
+  "KDP Supervisor preflight": {
+   "max_gap_h": 50,
+   "evidence": [
+    {
+     "file": "data/supervisor/preflight.json"
+    }
+   ],
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_supervisor.ps1"
+  },
+  "KDP Dashboard watchdog": {
+   "max_gap_h": 2,
+   "evidence": [
+    {
+     "file": "out/dashboard_keeper.log"
+    }
+   ],
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_dashboard_autostart.ps1"
+  },
+  "KDP Dashboard autostart": {
+   "max_gap_h": null,
+   "evidence": [],
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_dashboard_autostart.ps1",
+   "why_no_deadline": "runs only when the owner signs in"
+  },
+  "KDP Desk Lead daily": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "file": "out/desk_lead.log"
+    },
+    {
+     "state": "g0_desk_lead"
+    }
+   ],
+   "agents": [
+    "g0_desk_lead",
+    "g0_verifier"
+   ],
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_desk_lead.ps1"
+  },
+  "KDP CEO rounds": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "state": "g0_ceo"
+    }
+   ],
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_ceo.ps1"
+  },
+  "KDP CEO review": {
+   "max_gap_h": 30,
+   "evidence": [
+    {
+     "file": "data/ceo/judge.json"
+    }
+   ],
+   "rerun": "never",
+   "critical": false,
+   "installer": "tools/install_ceo.ps1",
+   "why_never": "an AI job: it only fits in the night window and draws on the shared daily cap"
+  },
+  "KDP Supervisor analyst": {
+   "max_gap_h": 30,
+   "evidence": [
+    {
+     "file": "data/supervisor/analyst.json"
+    }
+   ],
+   "rerun": "never",
+   "critical": false,
+   "installer": "tools/install_supervisor.ps1",
+   "why_never": "an AI job: it only fits in the night window and draws on the owner's Claude plan"
+  },
+  "KDP Drive backup": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "state": "g0_drive_backup"
+    },
+    {
+     "file": "out/drive_backup.log"
+    }
+   ],
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_drive_backup.ps1"
+  },
+  "KDP Spend Tracker": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "file": "out/spend_tracker.log"
+    },
+    {
+     "state": "g0_spend_tracker"
+    }
+   ],
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_spend_tracker.ps1"
+  },
+  "KDP Marketing coordinator": {
+   "max_gap_h": 14,
+   "evidence": [
+    {
+     "file": "out/marketing.log"
+    }
+   ],
+   "agents": [
+    "g6_coordinator"
+   ],
+   "rerun": "never",
+   "critical": true,
+   "installer": "tools/install_marketing_schedule.ps1",
+   "why_never": "it posts to social platforms; a second run could post twice",
+   "note": "AK-95: the daily go-live run also builds each live book's Amazon listing kit once (g6_golive.store_live step 'listing_kit' -> g5_listing_kit). AK-245: the kit is built ONCE per book, when it goes live, so it is on_demand, not on this task's 14 h clock (it showed 'stopped 226 h' with nothing wrong)."
+  },
+  "KDP AI night window": {
+   "max_gap_h": 30,
+   "evidence": [
+    {
+     "state": "g6_content_reviewer"
+    },
+    {
+     "file": "data/ai_usage.jsonl"
+    }
+   ],
+   "rerun": "never",
+   "critical": false,
+   "installer": "tools/install_ai_night_window.ps1",
+   "why_never": "AI jobs: night window and shared daily cap"
+  },
+  "KDP Performance Reader": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "file": "out/performance.log"
+    },
+    {
+     "state": "g6_performance_reader"
+    }
+   ],
+   "agents": [
+    "g6_performance_reader",
+    "g6_creative_director"
+   ],
+   "note": "AK-91: each run first re-plans drafted weeks that break the owner's format rules (g6_golive.py replan_formats: withdraws realistic-AI drafts, Creative Director re-plans the week under the 35% cap, Content Writer drafts), then plans next week. The result is the 'replan' key in out/performance.log. AK-102: the same re-plan first renders brand-look marker close-ups and blooms (one kind per run, to stay inside the task limit), then withdraws unsent video posts on clips made before the brand look, and posts whose cut failed, and re-plans their days; new drafts are cut by g6_video_finish.",
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_performance_schedule.ps1"
+  },
+  "KDP Creative Intel daily": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "state": "g6_creative_intel"
+    },
+    {
+     "state": "g6_trend_scout"
+    }
+   ],
+   "agents": [
+    "g6_creative_intel",
+    "g6_trend_scout"
+   ],
+   "note": "AK-100: the daily run also runs the Trend Scout, which pulls from the YouTube Data API once a week (about 1,800 of 10,000 quota units) and writes data/intel/trend_scout.json for the Creative Director",
+   "rerun": "ask",
+   "critical": false,
+   "installer": "tools/install_creative_intel.ps1",
+   "why_ask": "uses the YouTube API's daily quota"
+  },
+  "KDP Email agent": {
+   "max_gap_h": 2,
+   "evidence": [
+    {
+     "file": "out/email_agent.log"
+    },
+    {
+     "state": "g8_email_agent"
+    }
+   ],
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_email_agent.ps1",
+   "why_safe": "reads the inbox and writes drafts; it never sends"
+  },
+  "KDP Book factory daily": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "file": "out/book_factory_daily.log"
+    },
+    {
+     "state": "g0_book_factory"
+    }
+   ],
+   "rerun": "ask",
+   "critical": false,
+   "installer": "tools/install_book_factory.ps1",
+   "why_ask": "spends the day's free image allowance; since AK-97 each run also refills the 2-book buffer (starts at most one new book from the top ready concept, one drawing at a time, usage governor permitting)",
+   "ok_results": [
+    "OK",
+    "SKIPPED"
+   ],
+   "why_ok_results": "For the book factory SKIPPED means 'waiting for the owner' (finished up to a review step), not skipped for lack of memory: tools/book_factory.py maps finished->OK, waiting->SKIPPED, failed->FAILED."
+  },
+  "KDP Backlog Builder": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "file": "data/backlog.log"
+    },
+    {
+     "state": "g1_backlog"
+    }
+   ],
+   "rerun": "never",
+   "critical": false,
+   "installer": "tools/install_backlog_schedule.ps1",
+   "why_never": "its daily Gate 1 spends paid Canopy lookups (AK-97: US$0.01 each after the free 100, hard cap US$5 a month in tools/canopy_ledger.py); a keyword is never re-tried within 30 days"
+  },
+  "KDP Trend Watcher": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "state": "g1_trend_watcher"
+    }
+   ],
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_g1_schedule.ps1"
+  },
+  "KDP Keyword Scout": {
+   "max_gap_h": 170,
+   "evidence": [
+    {
+     "state": "g1_keyword_scout"
+    }
+   ],
+   "rerun": "never",
+   "critical": false,
+   "installer": "tools/install_g1_schedule.ps1",
+   "why_never": "uses scarce Canopy lookups"
+  },
+  "KDP G7 sales daily": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "file": "out/g7_daily.log"
+    },
+    {
+     "state": "g7_scorekeeper"
+    },
+    {
+     "state": "g7_growth_lead"
+    }
+   ],
+   "agents": [
+    "g7_scorekeeper",
+    "g7_outcome_sampler",
+    "g7_threshold_tuner",
+    "g7_growth_lead"
+   ],
+   "rerun": "ask",
+   "critical": false,
+   "installer": "tools/install_g7_schedule.ps1"
+  },
+  "KDP weekly rank sampler": {
+   "max_gap_h": 170,
+   "evidence": [
+    {
+     "file": "data/sampler.log"
+    }
+   ],
+   "rerun": "never",
+   "critical": false,
+   "installer": "tools/install_weekly_sampler.ps1",
+   "why_never": "uses scarce Canopy lookups"
+  },
+  "KDP post outcomes": {
+   "max_gap_h": 5,
+   "evidence": [
+    {
+     "file": "data/logs/post_outcomes.log"
+    },
+    {
+     "file": "data/g6/outcomes.json"
+    }
+   ],
+   "rerun": "safe",
+   "critical": false,
+   "note": "AK-88: every 3 h, asks Buffer and YouTube whether each queued post really went out (g6_golive.py sync). Was scheduled but missing from this registry, so nothing would have noticed it stopping.",
+   "installer": "tools/install_post_outcomes.ps1"
+  },
+  "KDP Supervisor model probe": {
+   "max_gap_h": null,
+   "evidence": [
+    {
+     "file": "data/supervisor/model_probe_claude_opus_5_5.json"
+    }
+   ],
+   "rerun": "never",
+   "critical": false,
+   "installer": "tools/install_supervisor.ps1",
+   "why_never": "an AI job: it only fits in the night window and draws on the owner's Claude plan",
+   "note": "One-time by the owner's design (14 Nov): it ran once on 15 Nov 04:15 to measure the cost of the model. Not nightly, so no interval is expected and no alarm is raised after its run."
+  },
+  "KDP Research to Concept": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "file": "data/research_to_concept.log"
+    },
+    {
+     "state": "g1_seed_writer"
+    },
+    {
+     "state": "g2_concept_ai"
+    }
+   ],
+   "agents": [
+    "g1_seed_writer",
+    "g2_concept_ai"
+   ],
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_research_to_concept.ps1",
+   "why_safe": "AI calls are skipped when the research and the plan are unchanged; AI usage is capped and governed; no Canopy, no posting"
+  },
+  "KDP Posting canary": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "state": "g6_canary"
+    },
+    {
+     "file": "out/canary.log"
+    }
+   ],
+   "agents": [
+    "g6_canary",
+    "g6_loop_owner"
+   ],
+   "note": "AK-180: every morning (06:15 and on wake) checks yesterday's posts went out with none expired; on a fail it redeploys the website media and the loop owner fills empty days ahead; Jira ticket only if that fails too. Result per day in data/g6/canary.jsonl.",
+   "rerun": "safe",
+   "critical": true,
+   "installer": "tools/install_canary.ps1"
+  },
+  "KDP Self-repair": {
+   "max_gap_h": 2,
+   "evidence": [
+    {
+     "state": "g0_self_repair"
+    },
+    {
+     "file": "out/self_repair.log"
+    }
+   ],
+   "agents": [
+    "g0_self_repair"
+   ],
+   "note": "AK-191: every 30 min (and after wake) fixes what the Supervisor found: scripted fixes for known failures, a gated headless Claude fixer for new crashes in our own code (merged only after its test, the size and protected-area checks and the full suite pass; auto-reverted if the crash comes back).",
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_self_repair.ps1"
+  },
+  "KDP Weekly self-audit": {
+   "max_gap_h": 198,
+   "evidence": [
+    {
+     "state": "g0_weekly_audit"
+    },
+    {
+     "file": "out/weekly_audit.log"
+    }
+   ],
+   "agents": [
+    "g0_weekly_audit"
+   ],
+   "note": "AK-206: Sundays 11:00 (and when the PC comes back) the business audits its own week: code counts posts, trust, self-repair, incidents, AI runs, Canopy and sales; one read-only Sonnet job writes docs/reports/weekly-audit-YYYY-MM-DD.md and up to 3 deduplicated Jira tickets.",
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_weekly_audit.ps1"
+  },
+  "KDP Cleaner": {
+   "max_gap_h": 26,
+   "evidence": [
+    {
+     "state": "g0_cleaner"
+    },
+    {
+     "file": "out/cleaner.log"
+    }
+   ],
+   "agents": [
+    "g0_cleaner"
+   ],
+   "note": "AK-259: frees computer space. Sweep on Sundays; every 2 hours it retries leftovers that were in use.",
+   "rerun": "safe",
+   "critical": false,
+   "installer": "tools/install_cleaner.ps1"
+  }
+ },
+ "on_demand": {
+  "g6_brand_kit": "a one-off: made once and uploaded; re-run by hand only when the brand changes",
+  "g0_domain": "a one-off setup record for the kettleandcrayon.com domain (AK-66); nothing needs to run it",
+  "g0_lead_session": "the lead Claude session, not a script",
+  "g5_handoff_builder": "run by the book factory when a book reaches hand-off; the owner's own KDP steps follow",
+  "g5_listing_kit": "built once per book by the go-live run ('KDP Marketing coordinator', g6_golive.store_live) when that book goes live; nothing to do between books"
+ },
+ "limits": {
+  "tasks_read_per_run": 3,
+  "quarantine_after_failures": 3,
+  "quarantine_window_h": 24,
+  "cards_per_day": 3,
+  "skip_rate_max_pct": 20,
+  "stale_lock_min": 30,
+  "usage_limit_nights": 3,
+  "shadow_checks": [],
+  "shadow_note": "Name a code check here (for example post-media) to make it run silently: it logs, it never alerts or acts."
+ }
+}

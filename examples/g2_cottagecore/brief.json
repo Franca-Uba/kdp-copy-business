@@ -1,0 +1,99 @@
+{
+  "_written_by": "AI step (Claude session, AK-29), 2026-11-07. The concept writer validates it; it does not trust it.",
+  "concept_id": "AK-C001-cottagecore-kitchen",
+  "theme": "Cottagecore Kitchen",
+  "world": "One stone cottage kitchen with a cast iron range, a pine table, a deep sink and a door to the vegetable garden, drawn across a whole year.",
+  "thread": "The same kitchen through four seasons in calendar order, with a small tabby cat hidden somewhere in every scene for the colorist to find.",
+  "audience": ["adults", "seniors", "beginners"],
+  "style": {
+    "line_weight": "thick uniform outlines, about 4-5 pt at print size",
+    "detail": "low to medium: large open shapes, no tiny fills, finishable in one sitting",
+    "layout": "one framed scene per page, printed single-sided"
+  },
+  "angle": ["seasonal_structure", "narrative_thread", "design_count_50plus", "single_sided", "bold_easy"],
+  "front_matter_pages": 2,
+  "why_slot": "Of the three niches assessed this week it was the only PASS.",
+  "title": "Cottagecore Kitchen",
+  "subtitle": "A Year of Cozy Scenes - Bold and Easy Coloring Book for Adults and Seniors with 52 Single-Sided Designs",
+  "description": "Spend a year in one cottage kitchen. These 52 cozy scenes follow a single stone kitchen from spring seed trays to a snowy midwinter night, drawn in bold, simple lines with large open shapes you can finish in one sitting.\n\nLook closely: a small tabby cat is hiding somewhere in every picture.\n\nInside you'll find rhubarb on a scrubbed pine table, strawberry jam bubbling in a copper pan, apple pie cooling by an autumn window and a gingerbread cottage being iced by the fire, arranged season by season in calendar order.\n\n- 52 original designs in four seasonal chapters of 13\n- Thick, bold outlines and low detail, suited to beginners and seniors\n- Every design printed single-sided, so markers and gel pens won't spoil the next picture\n- Large 8.5 x 11 inch pages, each scene framed on its own page",
+  "keyword_seeds": [
+    "cottage kitchen coloring book",
+    "spring summer fall winter coloring",
+    "baking coloring pages for adults",
+    "canning and preserving coloring book",
+    "herb garden coloring book",
+    "vegetable garden coloring",
+    "tea and baking coloring",
+    "relaxing coloring book for beginners",
+    "cat coloring book for adults"
+  ],
+  "keyword_terms": {
+    "baking": [7, 12, 27, 31, 40, 45, 46],
+    "preserving": [5, 14, 18, 29, 36, 50],
+    "canning": [5, 14, 29, 36, 50],
+    "herb": [4, 15, 26],
+    "tea": [20, 24, 39, 49]
+  },
+  "sections": [
+    {"name": "Spring", "pages": [
+      "Seed trays and terracotta pots lined up on a sunny windowsill",
+      "Rhubarb stalks bundled on a scrubbed pine table",
+      "A basket of fresh eggs beside a blue enamel jug",
+      "Wild garlic and nettles drying from a ceiling rack",
+      "Lemon curd jars cooling on a marble slab",
+      "Open back door onto a spring vegetable garden",
+      "Sweet buns proving under a linen cloth",
+      "Daffodils in a milk churn by the range",
+      "Sorting seed packets at a cluttered dresser",
+      "Asparagus spears tied with twine on a chopping board",
+      "Rain on the window above a deep farmhouse sink",
+      "A tiered cake stand with primrose biscuits",
+      "Rubber boots and a trug of radishes by the doorstep"
+    ]},
+    {"name": "Summer", "pages": [
+      "Strawberry jam bubbling in a copper preserving pan",
+      "Lavender bundles hanging over the kitchen sink",
+      "Picnic hamper packed on the kitchen bench",
+      "Bowl of cherries and a cherry pitter on the counter",
+      "Elderflower cordial bottles lined along a shelf",
+      "Zucchini and tomatoes heaped in a wicker basket",
+      "Iced tea pitcher with mint on the garden table",
+      "Bees around foxgloves outside the open window",
+      "Shelling peas into an enamel colander on the step",
+      "Berry pudding turned out onto a floral plate",
+      "Screen door and a dresser of mismatched teacups",
+      "Gooseberry fool in glass coupes on a tray",
+      "Basil, thyme and rosemary pots crowding the window ledge"
+    ]},
+    {"name": "Autumn", "pages": [
+      "Apple pie cooling by a window with falling leaves outside",
+      "Pumpkins and squash stacked beside the woodstove",
+      "Pickled beets and onions in tall glass jars",
+      "Blackberry basket and a stained wooden spoon",
+      "Bread dough rising in a ceramic bowl by the fire",
+      "Strings of onions and garlic plaited on a beam",
+      "Mushroom foraging haul spread on newspaper",
+      "Cider press and crates of windfall apples in the scullery",
+      "Spice rack and a mortar with cinnamon sticks",
+      "Pear and ginger chutney labelled for the pantry",
+      "Soup pot simmering on a cast iron range",
+      "Acorns, pinecones and gourds arranged in a long dough bowl",
+      "Knitted tea cozy on a brown teapot beside oatcakes"
+    ]},
+    {"name": "Winter", "pages": [
+      "Gingerbread cottage being iced on the table",
+      "Steamed pudding wrapped in cloth on the stove",
+      "Frost patterns on the pantry window and stacked tins",
+      "Hot cocoa mugs and marshmallows by the fireside",
+      "Citrus slices drying on a rack above the range",
+      "Star-topped fruit tarts on a cooling rack",
+      "Braided festive loaf with almonds on a board",
+      "Evergreen garland and candles along the mantel shelf",
+      "Snowy garden through the window with a bird feeder",
+      "Recipe cards and a well-thumbed cookbook beside a teacup",
+      "Marmalade oranges simmering in a big pot",
+      "Rocking chair, quilt and kettle by the stove",
+      "Midnight kitchen with a lit lamp and a sleeping cat on the hearth rug"
+    ]}
+  ]
+}

@@ -1,0 +1,11 @@
+pillow
+numpy
+scipy
+# Also required, installed separately: FFmpeg with libx264 (for marketing videos)
+pypdf
+openpyxl
+tzdata  # zoneinfo America/Toronto on Windows (scheduled pythonw has no system tz db)
+opencv-python-headless  # reviewer video frames (scheduled pythonw)
+gradio_client  # image_backends (scheduled pythonw)
+openpyxl  # g7 KDP report reader (scheduled pythonw)
+pyyaml  # AK-201 config/brand_rules.yaml (falls back to built-in rules if missing)

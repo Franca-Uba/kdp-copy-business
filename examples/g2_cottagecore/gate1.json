@@ -1,0 +1,128 @@
+{
+  "keyword": "cottagecore coloring book for adults",
+  "verdict": "PASS",
+  "assessed": "2026-11-07",
+  "reasons": [
+    "0 entrenched incumbents; 7 of 8 competitors at viable rank"
+  ],
+  "reconstructed": "rebuilt on 2026-11-07 from data/archive_snapshots.jsonl (the original niche_gate.py --json output was not saved). Evidence numbers are copied from examples/concept_cottagecore.json; the 8 snapshots are the archive rows from the same 16:35 UTC batch that match the theme, so membership of the original 8 is a best reconstruction. Autocomplete suggestions were not archived, so the list is empty rather than invented.",
+  "evidence": {
+    "autocomplete": [],
+    "autocomplete_count": 0,
+    "asins_checked": 8,
+    "best_rank": 7906,
+    "median_rank": 43530,
+    "titles_at_viable_rank": 7,
+    "titles_at_hit_rank": 6,
+    "entrenched_incumbents": 0,
+    "median_price": 9.99,
+    "subcategories": [
+      "Children's Coloring Books",
+      "Coloring Books for Grown-Ups",
+      "Comics & Manga Coloring Books for Grown-Ups",
+      "Flowers & Landscapes Coloring Books for Grown-Ups",
+      "Landscape",
+      "Landscape Architecture",
+      "Pen & Ink Drawing"
+    ]
+  },
+  "snapshots": [
+    {
+      "asin": "B0CH2BKWS2",
+      "title": "Country Farm Scenes: Coloring Book for Adults with Farmhouse Scenes",
+      "books_rank": 7906,
+      "sub_category": "Landscape",
+      "sub_rank": 2,
+      "ratings_total": 580,
+      "rating": 4.6,
+      "price": "$9.99",
+      "source": "canopy",
+      "is_ours": false
+    },
+    {
+      "asin": "B0C91RSC9J",
+      "title": "Woodland Retreat: 100 Pages of Tranquil Forest Hideaways",
+      "books_rank": 14980,
+      "sub_category": "Landscape Architecture",
+      "sub_rank": 2,
+      "ratings_total": 555,
+      "rating": 4.5,
+      "price": "$10.97",
+      "source": "canopy",
+      "is_ours": false
+    },
+    {
+      "asin": "B0FX98KQXH",
+      "title": "Monochrome Nature Coloring Book for Adults and Seniors",
+      "books_rank": 21659,
+      "sub_category": "Pen & Ink Drawing",
+      "sub_rank": 39,
+      "ratings_total": 140,
+      "rating": 4.5,
+      "price": "$9.99",
+      "source": "canopy",
+      "is_ours": false
+    },
+    {
+      "asin": "1497205719",
+      "title": "Garden of Fairytale Animals: A Curious Collection of Creatures to Color",
+      "books_rank": 42884,
+      "sub_category": "Comics & Manga Coloring Books for Grown-Ups",
+      "sub_rank": 27,
+      "ratings_total": 892,
+      "rating": 4.7,
+      "price": "$15.83",
+      "source": "canopy",
+      "is_ours": false
+    },
+    {
+      "asin": "1441342532",
+      "title": "Cottagecore Adult Coloring Book (31 stress-relieving designs)",
+      "books_rank": 43530,
+      "sub_category": "Coloring Books for Grown-Ups",
+      "sub_rank": 977,
+      "ratings_total": 495,
+      "rating": 4.6,
+      "price": "$6.51",
+      "source": "canopy",
+      "is_ours": false
+    },
+    {
+      "asin": "B0GWD5N2DC",
+      "title": "Woodland Retreat Cozy Scenes: Bold & Easy Hygge Designs",
+      "books_rank": 83035,
+      "sub_category": "Flowers & Landscapes Coloring Books for Grown-Ups",
+      "sub_rank": 361,
+      "ratings_total": 7,
+      "rating": 4.5,
+      "price": "$9.99",
+      "source": "canopy",
+      "is_ours": false
+    },
+    {
+      "asin": "B0C5GNJCT3",
+      "title": "Cottagecore Coloring Book for Adults: A Cottagecore Inspired Coloring Book",
+      "books_rank": 206733,
+      "sub_category": "Landscape",
+      "sub_rank": 97,
+      "ratings_total": 382,
+      "rating": 4.5,
+      "price": "$9.99",
+      "source": "canopy",
+      "is_ours": false
+    },
+    {
+      "asin": "B0BJS3HF68",
+      "title": "The Cottagecore Coloring Book: 30+ Charming Coloring Pages",
+      "books_rank": 323654,
+      "sub_category": "Children's Coloring Books",
+      "sub_rank": 4913,
+      "ratings_total": 31,
+      "rating": 4.4,
+      "price": "$8.95",
+      "source": "canopy",
+      "is_ours": false
+    }
+  ],
+  "requests_used": 0
+}

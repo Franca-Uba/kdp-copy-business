@@ -1,0 +1,22 @@
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@amazon.com header.s=rjt5 header.b=AbCdEf12;
+       spf=pass (google.com: domain of 0100019a-bounces@amazonses.com designates 54.240.8.1 as permitted sender) smtp.mailfrom=0100019a-bounces@amazonses.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=amazon.com
+From: Kindle Direct Publishing <kdp-no-reply@amazon.com>
+To: owner@example.com
+Subject: Your book is now live on Amazon
+Date: Thu, 12 Nov 2026 14:03:11 +0000
+Message-ID: <0100019a.live@email.amazonses.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/html; charset=UTF-8
+
+<html><body><p>Hello,</p>
+<p>Congratulations! Your paperback <b>Cottagecore Kitchen: A year of cozy kitchen scenes to color</b> is now live and available for purchase on Amazon.com.</p>
+<p><a href="https://www.amazon.com/dp/0306406152?ref=kdp_live">View your book on Amazon</a></p>
+<p>It can take up to 72 hours for all details to appear. Visit your <a href="https://kdp.amazon.com/bookshelf">Bookshelf</a>.</p>
+<p>If you'd also like to publish a Kindle eBook edition, start from your Bookshelf.</p>
+<p>&copy; 2026 Amazon.com, Inc. or its affiliates. All rights reserved.</p></body></html>
+--b1--

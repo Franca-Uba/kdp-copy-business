@@ -1,0 +1,45 @@
+.env
+data/*.db
+out/
+__pycache__/
+*.pyc
+.serena/
+data/sampler.log
+data/dashboard.pid
+data/trend_watcher.log
+data/keyword_scout.log
+data/inbox/
+
+# AK-39: KDP sales reports are the owner's private financial data; never commit them
+data/kdp_reports/
+data/backlog.log
+data/backlog.corrupt-*.json
+data/dashboard-*.pid
+data/truth/
+
+# AK-55: creative-intel runtime data. YouTube API data must be deleted after 30 days,
+# so it must never enter git history.
+data/intel/
+
+# AK-59: AI runtime data (usage log, one-at-a-time lock)
+data/ai_usage.jsonl
+data/claude_usage.json
+data/ai_runtime.lock
+
+# AK-62: Email agent runtime data (Gmail ids, subjects, sender hashes, drafts queue): private
+data/g8/
+
+# AK-71: CEO agent scratch files (the evidence pack is rebuilt every night)
+data/ceo/pack.json
+
+# AK-77: Supervisor scratch files (rebuilt every run)
+data/supervisor/tasks_cache.json
+data/supervisor/memory.json
+data/supervisor/probe_pack.json
+data/supervisor/runs.jsonl
+
+# AK-77: Supervisor results rewritten on every run (kept on disk for the dashboard, not in git)
+data/supervisor/proofs.json
+data/supervisor/preflight.json
+data/supervisor/findings.json
+data/supervisor/model_probe_*.json

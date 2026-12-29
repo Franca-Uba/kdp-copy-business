@@ -1,0 +1,12 @@
+Authentication-Results: mx.google.com;
+       dkim=fail header.i=@amazon.com;
+       spf=fail smtp.mailfrom=attacker.example;
+       dmarc=fail (p=QUARANTINE) header.from=amazon.com
+Authentication-Results: mx.google.com; dkim=pass header.i=@amazon.com; dmarc=pass header.from=amazon.com
+From: Kindle Direct Publishing <kdp-no-reply@amazon.com>
+Subject: Your book is now live on Amazon
+Date: Thu, 12 Nov 2026 16:00:00 +0000
+Message-ID: <spoof@attacker.example>
+Content-Type: text/plain; charset=UTF-8
+
+Your paperback Cottagecore Kitchen is now live: https://www.amazon.com/dp/0140449116

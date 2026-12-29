@@ -1,0 +1,250 @@
+# Kettle & Crayon brand rules: ONE file every agent's checks read (AK-201, the owner's yes 11 Dec 2026).
+#
+# When two agents disagree (the AI editor asked for a "restrained palette" while the brand look is the bold marker
+# palette; the reviewer let "stress" through as a question for the owner while the title check banned it), THIS FILE
+# settles it. Agents do not argue with it; they read it.
+#
+# Who changes it: the lead session, in one commit, with the reason in the commit message. Never per book or per week.
+# Loaded by tools/brand_rules.py. If this file is missing or broken, agents fall back to the same rules built into
+# the code (so nothing is ever posted unchecked) and the Truth Auditor's test shows it.
+# Patterns are Python regular expressions, matched case-insensitively.
+
+version: 1
+updated: "2026-12-11"
+ticket: AK-201
+
+brand:
+  name: "Kettle & Crayon"
+  handle: "@kettleandcrayon"            # Instagram, TikTok, YouTube
+  pinterest: "kettleandcrayonco"
+  website: "https://www.kettleandcrayon.com"
+  spelling: uk                          # posts are written in UK spelling; US books are respelled (cosy -> cozy)
+
+# How we sound. Used by the writers' briefs and the reviewer's voice check.
+voice:
+  tone: "cosy, warm, plain-spoken and calm; like a friend showing you a page, never a salesperson"
+  feel_words_allowed: [relaxing, cosy, cozy, unwind, slow evening, quiet, gentle, calm evening]
+  avoid: "hype, urgency, exclamation-mark selling, AI-sounding filler, any promise about health or mood"
+
+# Copy rules: titles, listings, posts, website, email replies. One list each, used by every checker.
+claims:
+  # HARD: never in any copy. Anything that implies a health or mental-health effect (CLAUDE.md "no medical claims").
+  # Settled 11 Dec: "stress", "self-care" and "mindful" in any form are banned everywhere (they were banned in titles
+  # but only flagged in posts, which sent the question to the owner; only money waits for her).
+  health_banned:
+    - '\bcure[sd]?\b'
+    - '\bheal(s|ing|ed)?\b'
+    - '\btreat(s|ment|ing)?\b'
+    - '\btherap(y|ies|eutic|ist)\b'
+    - '\banxiety\b'
+    - '\bdepress(ion|ed)?\b'
+    - '\bptsd\b'
+    - '\badhd\b'
+    - '\bmental[- ]health\b'
+    - '\bclinically\b'
+    - '\bmedical\b'
+    - '\bdiagnos'
+    - '\binsomnia\b'
+    - '\bstress\w*\b'
+    - '\bde-?stress\w*\b'
+    - '\banti[- ]?stress\b'
+    - '\bpanic\b'
+    - '\btrauma\b'
+    - '\bdoctor'
+    - '\bproven\b'
+    - '\bself[- ]care\b'
+    - '\bmindful\w*\b'
+    - '\bmeditat\w*\b'
+    - '\bcalms? (your|the) (mind|nerves)\b'
+    - '\brelieves?\b'
+    - '\brelief\b'
+    - '\breduc(e|es|ing)\s+(stress|anxiety|pain|blood)'
+    - '\bblood pressure\b'
+    - '\bdementia\b'
+    - '\balzheimer'
+    - '\bautis(m|tic)\b'
+    - '\bsleep (better|aid)\b'
+    - '\bdetox\b'
+    - '\bscientifically\b'
+    - '\bwellness benefits\b'
+  # SOFT: allowed words that often sit next to a claim. The reviewer looks twice; it never asks the owner.
+  health_near_miss:
+    - '\bwell[- ]?being\b'
+    - '\bwellness\b'
+    - '\bsoothing\b'
+    - '\bsleep\b'
+    - '\bmental\b'
+    - '\bworr(y|ies)\b'
+    - '\bburn[- ]?out\b'
+  # Things we can't prove, or that are untrue for AI-assisted art.
+  unverifiable:
+    - '\bbest[- ]?sell'
+    - '#\s?1\b'
+    - '\bnumber one\b'
+    - '\baward'
+    - '\bguarantee'
+  # The art is AI-made (KDP disclosure, TikTok AI label, YouTube synthetic-media flag): never claim it is hand-made.
+  hand_made:
+    - '\bhand[- ]?drawn\b'
+    - '\bhand[- ]?illustrated\b'
+    - '\bi\s+drew\b'
+    - '\bdrawn\s+by\s+(me|hand)\b'
+    - '\billustrated\s+by\s+me\b'
+    - '\bno\s+ai\b'
+    - '\bnot\s+ai\b'
+    - '\bhuman[- ]made\b'
+    - '\bai[- ]free\b'
+  # Rival colouring-book brands and authors: never named in our copy or metadata.
+  competitors:
+    - '\bcoco\s*wyo\b'
+    - '\bbobbie\s*goods\b'
+    - '\bjohanna\s*basford\b'
+    - '\bkerby\s*rosanes\b'
+    - '\bmillie\s*marotta\b'
+    - '\bjade\s*summer\b'
+    - '\bthaneeya\s*mcardle\b'
+  # Franchise, character and celebrity marks: never.
+  ip_marks:
+    - '\bdisney\b'
+    - '\bpixar\b'
+    - '\bmarvel\b'
+    - '\bharry\s*potter\b'
+    - '\bhogwarts\b'
+    - '\bpok[eé]mon\b'
+    - '\bhello\s*kitty\b'
+    - '\bsanrio\b'
+    - '\bbarbie\b'
+    - '\bghibli\b'
+    - '\btotoro\b'
+    - '\bstar\s*wars\b'
+    - '\blego\b'
+    - '\bminecraft\b'
+    - '\bbluey\b'
+    - '\bpeppa\s*pig\b'
+    - '\bsnoopy\b'
+    - '\bsesame\s*street\b'
+    - '\btaylor\s*swift\b'
+  # Art-supply brands: may appear only after a human look (never in titles or listings).
+  supply_marks:
+    - '\bcrayola\b'
+    - '\bprismacolor\b'
+    - '\bfaber[- ]?castell\b'
+    - '\bcopic\b'
+    - '\bstaedtler\b'
+    - '\bposca\b'
+    - '\bohuhu\b'
+    - '\barteza\b'
+    - '\bsharpie\b'
+    - '\bderwent\b'
+    - "\\bcaran\\s*d'?ache\\b"
+    - '\btombow\b'
+
+# Hooks and phrases that make a post read as an ad or as AI filler. Never in a hook, caption or title.
+banned_hooks:
+  hard_sell:
+    - '\bshop now\b'
+    - '\bbuy now\b'
+    - '\border (?:yours )?(?:now|today)\b'
+    - "\\bdon(?:'|’)t miss\\b"
+    - '\blimited time\b'
+    - '\bget yours\b'
+    - '\bhurry\b'
+    - '\btoday only\b'
+    - "\\byou won(?:'|’)t believe\\b"
+    - '\blast chance\b'
+  ai_filler:
+    - '\bunleash\b'
+    - '\belevate your\b'
+    - '\bdive into\b'
+    - '\bdelve\b'
+    - '\bembark\b'
+    - '\blook no further\b'
+    - "\\bwhether you(?:'|’)re\\b"
+    - '\btransform your\b'
+    - '\bunlock\b'
+    - '\bimmerse yourself\b'
+    - '\bdiscover the joy\b'
+    - '\bperfect for anyone\b'
+    - '\btake your \w+ to the next level\b'
+    - '\bgame[- ]changer\b'
+    - "\\bin today(?:'|’)s fast[- ]paced\\b"
+    - '\ba testament to\b'
+    - '\btapestry\b'
+    - '\bindulge in\b'
+    - '\bsay goodbye to\b'
+
+# The brand look. Settled 24 Nov (AK-88) and confirmed here: the bold 12-shade marker palette IS the look. The AI
+# editor's notes about colour, palette, crop or texture are advice (logged for Creative Intel), never a hold or a
+# rewrite; it does not ask for "restrained", "muted" or "pastel" colours.
+look:
+  palette_version: "kc-marker/1"
+  ai_look_notes: advice                 # advice | hold. "advice" = never holds a post for colour/crop/look
+  palette:                              # alcohol-marker shades, warm cottage leaning. 12 colours, HSV s >= 0.45, v 0.55-1.0
+    tomato: [229, 72, 56]
+    marigold: [247, 171, 32]
+    butter: [250, 214, 52]
+    leaf: [92, 176, 72]
+    sage: [70, 150, 100]
+    teal: [32, 158, 160]
+    cornflower: [66, 124, 214]
+    plum: [140, 82, 178]
+    berry: [214, 60, 120]
+    blush: [242, 120, 140]
+    terracotta: [196, 98, 52]
+    chestnut: [150, 88, 54]
+
+# Interior line art at print size (tools/line_art_quality.py; AK-201). Bold and easy sells: ~1.5-3 mm lines.
+art:
+  bold-easy: {target_mm: 1.5, min_line_mm: 1.0, max_thin: 0.35, max_tiny: 150, max_specks: 40, max_fill: 0.02, max_wash: 0.01, max_add_mm: 1.2, redraw_line_mm: 0.8}
+  kids-bold: {target_mm: 2.0, min_line_mm: 1.4, max_thin: 0.25, max_tiny: 60, max_specks: 20, max_fill: 0.02, max_wash: 0.01, max_add_mm: 1.6, redraw_line_mm: 1.1}
+
+# Platform limits (the routes' real limits; tests keep g6_content_writer and g6_coordinator equal to these).
+platforms:
+  pinterest: {title: 100, text: 490, alt_text: 500, hashtags: 0}      # Buffer refuses > 500
+  tiktok: {text: 2200, hashtags: 4, on_screen_text: 60}
+  instagram: {text: 2150, hashtags: 4, alt_text: 500, first_line: 125}
+  youtube_shorts: {title: 100, text: 4900, hashtags: 3}
+  rules:
+    - "TikTok via API: no logo and no 'available on Amazon' overlay; brand-content and AI labels set"
+    - "Pinterest: 5-10 distinct designs per book; 3-5 pins a day in weeks 1-4; never duplicate content (spam policy)"
+    - "AI-made art is labelled honestly on every platform"
+    - "Reddit and Facebook groups: drafted only; a person posts (no automated promotion)"
+
+# the owner's standing rules (CLAUDE.md, HANDOVER.md, her rulings). Agents quote these by id in their reasons.
+# Series (AK-201 item 5). Recognisable series sell the next book: same format, same cover framing, same title
+# pattern, and on Amazon one Series name links them ("Book N of M"). Coloring books are not low-content by
+# default, so KDP lets them join a series (KDP help G201097560 / GGE5T76TWKA85DJM). The Series name goes in the
+# KDP form exactly as written here, with no number and no book title. tools/series.py reads this section;
+# g1_backlog favours candidates that fit a series, the brief bridge and g2_title_subtitle keep the pattern.
+series:
+  cozy-worlds:
+    name: "Kettle & Crayon Cozy Worlds"
+    audience: adults
+    style: bold-easy
+    trim: "8.5 x 11 in"
+    cover_look: series
+    title_pattern: "{world}"                         # the world's name alone: "Toadstool Hollow"
+    subtitle_tail: "Bold and Easy Coloring Book for Adults and Seniors with {designs} Single-Sided Designs"
+    members: [cottagecore-kitchen, toadstool-hollow, the-hedgewitch-s-cottage, love-letters-at-hearthside-post]
+  little-colourers:
+    name: "Kettle & Crayon Little Colorers"
+    audience: kids
+    style: kids-bold
+    trim: "8.5 x 11 in"
+    cover_look: series
+    title_pattern: "{world}"
+    subtitle_tail: "Big and Easy Coloring Book for Kids with {designs} Single-Sided Designs"
+    members: []
+
+standing_rules:
+  - {id: no_spend, rule: "Nothing paid without the owner's explicit yes; every spend goes in the spend ledger"}
+  - {id: only_money_waits, rule: "Only money (and KDP uploads, passwords, keys, terms, accounts) waits for the owner; everything else is a default with a veto window"}
+  - {id: no_kdp_bot, rule: "No bot touches KDP; the pipeline stops at a finished handoff package"}
+  - {id: no_scraping, rule: "No scraping or UI automation of Amazon, Pinterest, TikTok, Instagram or YouTube; official APIs or approved tools only"}
+  - {id: no_medical, rule: "No medical or health claims in any copy ('relaxing', 'cosy', 'unwind' are fine)"}
+  - {id: posts_never_wait, rule: "No post waits for the owner's OK; code checks and the AI editor approve, she has a veto window"}
+  - {id: honest_ai, rule: "AI-made art is disclosed (KDP, TikTok, YouTube) and never called hand-drawn"}
+  - {id: hit_rate, rule: "2 new titles per format per week: optimise hit rate per slot; HOLD rather than publish a weak book"}
+  - {id: model_ceiling, rule: "No AI job above Opus 5.5 at medium effort, never Fable; agents default to Sonnet, routine checks Haiku"}
+  - {id: ceo_recommends, rule: "The CEO agent recommends; it never switches tasks on or off or changes config"}
+  - {id: never_private, rule: "Never touch the private system (PRV-* tasks, port 8765)"}

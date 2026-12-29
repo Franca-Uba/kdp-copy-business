@@ -1,0 +1,529 @@
+{
+  "concept_id": "AK-C001-cottagecore-kitchen",
+  "generated": "2026-11-07",
+  "niche_keyword": "cottagecore coloring book for adults",
+  "theme": "Cottagecore Kitchen",
+  "world": "One stone cottage kitchen with a cast iron range, a pine table, a deep sink and a door to the vegetable garden, drawn across a whole year.",
+  "thread": "The same kitchen through four seasons in calendar order, with a small tabby cat hidden somewhere in every scene for the colorist to find.",
+  "audience": [
+    "adults",
+    "seniors",
+    "beginners"
+  ],
+  "style": {
+    "line_weight": "thick uniform outlines, about 4-5 pt at print size",
+    "detail": "low to medium: large open shapes, no tiny fills, finishable in one sitting",
+    "layout": "one framed scene per page, printed single-sided"
+  },
+  "angle": [
+    "seasonal_structure",
+    "narrative_thread",
+    "design_count_50plus",
+    "single_sided",
+    "bold_easy"
+  ],
+  "design_count": 52,
+  "front_matter_pages": 2,
+  "page_plan": [
+    {
+      "n": 1,
+      "section": "Spring",
+      "subject": "Seed trays and terracotta pots lined up on a sunny windowsill"
+    },
+    {
+      "n": 2,
+      "section": "Spring",
+      "subject": "Rhubarb stalks bundled on a scrubbed pine table"
+    },
+    {
+      "n": 3,
+      "section": "Spring",
+      "subject": "A basket of fresh eggs beside a blue enamel jug"
+    },
+    {
+      "n": 4,
+      "section": "Spring",
+      "subject": "Wild garlic and nettles drying from a ceiling rack"
+    },
+    {
+      "n": 5,
+      "section": "Spring",
+      "subject": "Lemon curd jars cooling on a marble slab"
+    },
+    {
+      "n": 6,
+      "section": "Spring",
+      "subject": "Open back door onto a spring vegetable garden"
+    },
+    {
+      "n": 7,
+      "section": "Spring",
+      "subject": "Sweet buns proving under a linen cloth"
+    },
+    {
+      "n": 8,
+      "section": "Spring",
+      "subject": "Daffodils in a milk churn by the range"
+    },
+    {
+      "n": 9,
+      "section": "Spring",
+      "subject": "Sorting seed packets at a cluttered dresser"
+    },
+    {
+      "n": 10,
+      "section": "Spring",
+      "subject": "Asparagus spears tied with twine on a chopping board"
+    },
+    {
+      "n": 11,
+      "section": "Spring",
+      "subject": "Rain on the window above a deep farmhouse sink"
+    },
+    {
+      "n": 12,
+      "section": "Spring",
+      "subject": "A tiered cake stand with primrose biscuits"
+    },
+    {
+      "n": 13,
+      "section": "Spring",
+      "subject": "Rubber boots and a trug of radishes by the doorstep"
+    },
+    {
+      "n": 14,
+      "section": "Summer",
+      "subject": "Strawberry jam bubbling in a copper preserving pan"
+    },
+    {
+      "n": 15,
+      "section": "Summer",
+      "subject": "Lavender bundles hanging over the kitchen sink"
+    },
+    {
+      "n": 16,
+      "section": "Summer",
+      "subject": "Picnic hamper packed on the kitchen bench"
+    },
+    {
+      "n": 17,
+      "section": "Summer",
+      "subject": "Bowl of cherries and a cherry pitter on the counter"
+    },
+    {
+      "n": 18,
+      "section": "Summer",
+      "subject": "Elderflower cordial bottles lined along a shelf"
+    },
+    {
+      "n": 19,
+      "section": "Summer",
+      "subject": "Zucchini and tomatoes heaped in a wicker basket"
+    },
+    {
+      "n": 20,
+      "section": "Summer",
+      "subject": "Iced tea pitcher with mint on the garden table"
+    },
+    {
+      "n": 21,
+      "section": "Summer",
+      "subject": "Bees around foxgloves outside the open window"
+    },
+    {
+      "n": 22,
+      "section": "Summer",
+      "subject": "Shelling peas into an enamel colander on the step"
+    },
+    {
+      "n": 23,
+      "section": "Summer",
+      "subject": "Berry pudding turned out onto a floral plate"
+    },
+    {
+      "n": 24,
+      "section": "Summer",
+      "subject": "Screen door and a dresser of mismatched teacups"
+    },
+    {
+      "n": 25,
+      "section": "Summer",
+      "subject": "Gooseberry fool in glass coupes on a tray"
+    },
+    {
+      "n": 26,
+      "section": "Summer",
+      "subject": "Basil, thyme and rosemary pots crowding the window ledge"
+    },
+    {
+      "n": 27,
+      "section": "Autumn",
+      "subject": "Apple pie cooling by a window with falling leaves outside"
+    },
+    {
+      "n": 28,
+      "section": "Autumn",
+      "subject": "Pumpkins and squash stacked beside the woodstove"
+    },
+    {
+      "n": 29,
+      "section": "Autumn",
+      "subject": "Pickled beets and onions in tall glass jars"
+    },
+    {
+      "n": 30,
+      "section": "Autumn",
+      "subject": "Blackberry basket and a stained wooden spoon"
+    },
+    {
+      "n": 31,
+      "section": "Autumn",
+      "subject": "Bread dough rising in a ceramic bowl by the fire"
+    },
+    {
+      "n": 32,
+      "section": "Autumn",
+      "subject": "Strings of onions and garlic plaited on a beam"
+    },
+    {
+      "n": 33,
+      "section": "Autumn",
+      "subject": "Mushroom foraging haul spread on newspaper"
+    },
+    {
+      "n": 34,
+      "section": "Autumn",
+      "subject": "Cider press and crates of windfall apples in the scullery"
+    },
+    {
+      "n": 35,
+      "section": "Autumn",
+      "subject": "Spice rack and a mortar with cinnamon sticks"
+    },
+    {
+      "n": 36,
+      "section": "Autumn",
+      "subject": "Pear and ginger chutney labelled for the pantry"
+    },
+    {
+      "n": 37,
+      "section": "Autumn",
+      "subject": "Soup pot simmering on a cast iron range"
+    },
+    {
+      "n": 38,
+      "section": "Autumn",
+      "subject": "Acorns, pinecones and gourds arranged in a long dough bowl"
+    },
+    {
+      "n": 39,
+      "section": "Autumn",
+      "subject": "Knitted tea cozy on a brown teapot beside oatcakes"
+    },
+    {
+      "n": 40,
+      "section": "Winter",
+      "subject": "Gingerbread cottage being iced on the table"
+    },
+    {
+      "n": 41,
+      "section": "Winter",
+      "subject": "Steamed pudding wrapped in cloth on the stove"
+    },
+    {
+      "n": 42,
+      "section": "Winter",
+      "subject": "Frost patterns on the pantry window and stacked tins"
+    },
+    {
+      "n": 43,
+      "section": "Winter",
+      "subject": "Hot cocoa mugs and marshmallows by the fireside"
+    },
+    {
+      "n": 44,
+      "section": "Winter",
+      "subject": "Citrus slices drying on a rack above the range"
+    },
+    {
+      "n": 45,
+      "section": "Winter",
+      "subject": "Star-topped fruit tarts on a cooling rack"
+    },
+    {
+      "n": 46,
+      "section": "Winter",
+      "subject": "Braided festive loaf with almonds on a board"
+    },
+    {
+      "n": 47,
+      "section": "Winter",
+      "subject": "Evergreen garland and candles along the mantel shelf"
+    },
+    {
+      "n": 48,
+      "section": "Winter",
+      "subject": "Snowy garden through the window with a bird feeder"
+    },
+    {
+      "n": 49,
+      "section": "Winter",
+      "subject": "Recipe cards and a well-thumbed cookbook beside a teacup"
+    },
+    {
+      "n": 50,
+      "section": "Winter",
+      "subject": "Marmalade oranges simmering in a big pot"
+    },
+    {
+      "n": 51,
+      "section": "Winter",
+      "subject": "Rocking chair, quilt and kettle by the stove"
+    },
+    {
+      "n": 52,
+      "section": "Winter",
+      "subject": "Midnight kitchen with a lit lamp and a sleeping cat on the hearth rug"
+    }
+  ],
+  "sections": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+  ],
+  "page_count": 106,
+  "trim": "8.5 x 11 in",
+  "list_price": 9.99,
+  "author": "LEAVE AS YOUR KDP ACCOUNT NAME",
+  "reading_age": "Leave blank",
+  "expanded_distribution": "No",
+  "expanded_why": "raises the minimum list price and adds no reach for a first title",
+  "why_slot": "Gate 1 PASS for `cottagecore coloring book for adults`: best competitor rank 7,906, 0 entrenched incumbents. Of the three niches assessed this week it was the only PASS.",
+  "niche_evidence": "Keyword `cottagecore coloring book for adults`, assessed 2026-11-07, 8 competitors checked.\n\n- Best competitor rank: **7,906** in Books\n- Median competitor rank: **43,530**\n- Titles at viable rank (<=250,000): **7**\n- Titles at hit rank (<=100,000): **6**\n- Entrenched incumbents (>=1,000 ratings): **0**\n- Median price: **$9.99**\n\n_Source: rebuilt on 2026-11-07 from data/archive_snapshots.jsonl (the original niche_gate.py --json output was not saved). Evidence numbers are copied from examples/concept_cottagecore.json; the 8 snapshots are the archive rows from the same 16:35 UTC batch that match the theme, so membership of the original 8 is a best reconstruction. Autocomplete suggestions were not archived, so the list is empty rather than invented._",
+  "pipeline": {
+    "g2_concept_writer": "2026-11-07",
+    "g2_differentiator": "2026-11-07",
+    "g2_title_subtitle": "2026-11-07",
+    "g2_keyword_category": "2026-11-07"
+  },
+  "differentiation": {
+    "verdict": "PASS",
+    "competitors_compared": 8,
+    "competitor_titles": [
+      "Country Farm Scenes: Coloring Book for Adults with Farmhouse Scenes",
+      "Woodland Retreat: 100 Pages of Tranquil Forest Hideaways",
+      "Monochrome Nature Coloring Book for Adults and Seniors",
+      "Garden of Fairytale Animals: A Curious Collection of Creatures to Color",
+      "Cottagecore Adult Coloring Book (31 stress-relieving designs)",
+      "Woodland Retreat Cozy Scenes: Bold & Easy Hygge Designs",
+      "Cottagecore Coloring Book for Adults: A Cottagecore Inspired Coloring Book",
+      "The Cottagecore Coloring Book: 30+ Charming Coloring Pages"
+    ],
+    "nearest_competitor": {
+      "title": "Cottagecore Coloring Book for Adults: A Cottagecore Inspired Coloring Book",
+      "overlap": 0.05
+    },
+    "own_catalogue_compared": 0,
+    "nearest_own": {
+      "concept_id": null,
+      "theme_overlap": 0.0,
+      "page_overlap": 0.0
+    },
+    "angle_share": {
+      "bold_easy": 0.12,
+      "seniors": 0.12,
+      "design_count_50plus": 0.12,
+      "single_sided": 0.0,
+      "seasonal_structure": 0.0,
+      "narrative_thread": 0.0,
+      "kids_crossover": 0.0,
+      "intricate": 0.0
+    },
+    "angle_open": [
+      "seasonal_structure",
+      "narrative_thread",
+      "design_count_50plus",
+      "single_sided",
+      "bold_easy"
+    ],
+    "angle_crowded": [],
+    "suggestions": [
+      "kids_crossover: for kids as well as adults (0% of competitors claim it)",
+      "intricate: intricate, detailed designs (0% of competitors claim it)",
+      "seniors: made for seniors (12% of competitors claim it)"
+    ],
+    "reasons": [
+      "open angles: organised by season, a thread through the book (e.g. something hidden on every page), 50+ designs, single-sided pages, bold, easy lines"
+    ],
+    "checked": "2026-11-07"
+  },
+  "title": "Cottagecore Kitchen",
+  "subtitle": "A Year of Cozy Scenes - Bold and Easy Coloring Book for Adults and Seniors with 52 Single-Sided Designs",
+  "description": "Spend a year in one cottage kitchen. These 52 cozy scenes follow a single stone kitchen from spring seed trays to a snowy midwinter night, drawn in bold, simple lines with large open shapes you can finish in one sitting.\n\nLook closely: a small tabby cat is hiding somewhere in every picture.\n\nInside you'll find rhubarb on a scrubbed pine table, strawberry jam bubbling in a copper pan, apple pie cooling by an autumn window and a gingerbread cottage being iced by the fire, arranged season by season in calendar order.\n\n- 52 original designs in four seasonal chapters of 13\n- Thick, bold outlines and low detail, suited to beginners and seniors\n- Every design printed single-sided, so markers and gel pens won't spoil the next picture\n- Large 8.5 x 11 inch pages, each scene framed on its own page",
+  "text_ai_note": "no text in the interior; the listing description is metadata, not book content",
+  "title_checks": {
+    "title_plus_subtitle_chars": 122,
+    "title_chars": 19,
+    "title_over_60_skim_advice": false,
+    "description_chars": 798,
+    "description_source": "brief",
+    "nearest_competitor_title_overlap": 0.29,
+    "rules_source": "docs/research/g2_kdp_rules.md (read 2026-11-07)"
+  },
+  "keywords": [
+    "spring summer fall winter coloring",
+    "tea and baking coloring",
+    "herb garden coloring book",
+    "canning and preserving coloring book",
+    "relaxing coloring book for beginners",
+    "vegetable garden coloring",
+    "cottage kitchen coloring book"
+  ],
+  "categories": [
+    "Books > Crafts, Hobbies & Home > Crafts & Hobbies > Coloring Books for Grown-Ups > Flowers & Landscapes",
+    "Books > Crafts, Hobbies & Home > Crafts & Hobbies > Coloring Books for Grown-Ups > Cities & Architecture"
+  ],
+  "category_3": "Books > Crafts, Hobbies & Home > Crafts & Hobbies > Coloring Books for Grown-Ups",
+  "keyword_report": {
+    "picked": [
+      {
+        "keyword": "spring summer fall winter coloring",
+        "source": "seed",
+        "adds": [
+          "autumn",
+          "spring",
+          "summer",
+          "winter"
+        ]
+      },
+      {
+        "keyword": "tea and baking coloring",
+        "source": "seed",
+        "adds": [
+          "baking",
+          "tea"
+        ]
+      },
+      {
+        "keyword": "herb garden coloring book",
+        "source": "seed",
+        "adds": [
+          "garden",
+          "herb"
+        ]
+      },
+      {
+        "keyword": "canning and preserving coloring book",
+        "source": "seed",
+        "adds": [
+          "canning",
+          "preserving"
+        ]
+      },
+      {
+        "keyword": "relaxing coloring book for beginners",
+        "source": "seed",
+        "adds": [
+          "beginner",
+          "relaxing"
+        ]
+      },
+      {
+        "keyword": "vegetable garden coloring",
+        "source": "seed",
+        "adds": [
+          "vegetable"
+        ]
+      },
+      {
+        "keyword": "cottage kitchen coloring book",
+        "source": "seed",
+        "adds": [
+          "cottage"
+        ]
+      }
+    ],
+    "rejected": [
+      {
+        "phrase": "country farm scenes",
+        "source": "competitor",
+        "why": "not true of this book: ['country', 'farm']"
+      },
+      {
+        "phrase": "woodland retreat",
+        "source": "competitor",
+        "why": "not true of this book: ['retreat', 'woodland']"
+      },
+      {
+        "phrase": "100 pages of tranquil forest hideaways",
+        "source": "competitor",
+        "why": "not true of this book: ['100', 'forest', 'hideaway', 'tranquil']"
+      },
+      {
+        "phrase": "garden of fairytale animals",
+        "source": "competitor",
+        "why": "not true of this book: ['animal', 'fairytale']"
+      },
+      {
+        "phrase": "31 stress",
+        "source": "competitor",
+        "why": "banned wording ['stress']"
+      },
+      {
+        "phrase": "relieving designs",
+        "source": "competitor",
+        "why": "not true of this book: ['relieving']"
+      },
+      {
+        "phrase": "woodland retreat cozy scenes",
+        "source": "competitor",
+        "why": "not true of this book: ['retreat', 'woodland']"
+      },
+      {
+        "phrase": "bold & easy hygge designs",
+        "source": "competitor",
+        "why": "not true of this book: ['hygge']"
+      },
+      {
+        "phrase": "a cottagecore inspired coloring book",
+        "source": "competitor",
+        "why": "not true of this book: ['inspired']"
+      },
+      {
+        "phrase": "30 charming coloring pages",
+        "source": "competitor",
+        "why": "not true of this book: ['30', 'charming']"
+      },
+      {
+        "phrase": "cat coloring book for adults",
+        "source": "seed",
+        "why": "not true of this book: ['cat']"
+      }
+    ],
+    "rules_source": "docs/research/g2_kdp_rules.md (read 2026-11-07)"
+  },
+  "category_report": {
+    "chosen": [
+      {
+        "path": "Books > Crafts, Hobbies & Home > Crafts & Hobbies > Coloring Books for Grown-Ups > Flowers & Landscapes",
+        "why": "8 pages match; 1 Gate 1 competitor(s) rank here; name seen on ranked competitors"
+      },
+      {
+        "path": "Books > Crafts, Hobbies & Home > Crafts & Hobbies > Coloring Books for Grown-Ups > Cities & Architecture",
+        "why": "4 pages match; 0 Gate 1 competitor(s) rank here; name seen on ranked competitors"
+      },
+      {
+        "path": "Books > Crafts, Hobbies & Home > Crafts & Hobbies > Coloring Books for Grown-Ups",
+        "why": "the parent shelf for every adult colouring book; 1 Gate 1 competitor(s) rank here"
+      }
+    ],
+    "unmapped_competitor_categories": [
+      "Children's Coloring Books",
+      "Landscape",
+      "Landscape Architecture",
+      "Pen & Ink Drawing"
+    ],
+    "note": "KDP allows 3 categories; build_handoff.py takes 2, so the third is in category_3"
+  }
+}

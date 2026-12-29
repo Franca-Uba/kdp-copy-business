@@ -1,0 +1,12 @@
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@amazon.com header.s=rjt5 header.b=AbCdEf12;
+       spf=pass (google.com: domain of 0100019a-bounces@amazonses.com designates 54.240.8.1 as permitted sender) smtp.mailfrom=0100019a-bounces@amazonses.com;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=amazon.com
+From: Kindle Direct Publishing <kdp-no-reply@amazon.com>
+Subject: Action Required: Cottagecore Kitchen
+Date: Thu, 12 Nov 2026 15:00:00 +0000
+Message-ID: <issue@email.amazonses.com>
+Content-Type: text/plain; charset=UTF-8
+
+Hello, during our review we found an issue with your book's cover. Your book has not been published.
+Please update your files on your Bookshelf. (c) Amazon.com. All rights reserved.

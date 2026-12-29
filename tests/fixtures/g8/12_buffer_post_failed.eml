@@ -1,0 +1,19 @@
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@buffer.com header.s=s1 header.b=AbCdEf12;
+       spf=pass (google.com: domain of bounces@buffer.com designates 54.240.8.1 as permitted sender) smtp.mailfrom=bounces@buffer.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=buffer.com
+From: Buffer <hello@buffer.com>
+To: brand@example.com
+Subject: One of your updates failed to post
+Date: Fri, 13 Nov 2026 17:06:12 +0000
+Message-ID: <failed.post.1@buffer.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hi there,
+
+One of your updates for Pinterest failed to post.
+
+Uh oh! It looks like this site doesn't allow pins to be saved.
+
+You can retry it from your Buffer dashboard.

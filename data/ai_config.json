@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "model": "sonnet",
+  "models": {
+    "g6_content_reviewer": "sonnet",
+    "g8_email_agent": "haiku"
+  },
+  "_note_ak201_models": "AK-201: routine classification moves to Haiku only after a side-by-side sample on the real code path (docs/research/ak-201-series-and-models.md). Email sorting: Haiku 8/8 = Sonnet 8/8, injection caught by both, so g8_email_agent uses Haiku; the code still decides what may be sent. The AI editor stays on Sonnet: it judges pictures for taste, gates every post, and was not sampled yet. Creative planning and writing stay on Sonnet.",
+  "daily_cap_runs": 40,
+  "daily_cap_usd": 2.0,
+  "max_jobs_per_run": 10,
+  "timeout_s": 240,
+  "max_turns": 6,
+  "governed_cap_runs": 150,
+  "governed_cap_usd": 8.0,
+  "max_agent_share": 0.6,
+  "_note_ak114": "The usage governor governs: with a fresh plan-usage reading the day may use up to governed_cap_runs/usd and the governor's P1/P2/P3 lines on the real 5-hour and weekly % decide; with no fresh reading the fixed daily_cap_runs/usd apply. No agent takes more than max_agent_share of the day's runs while another also wants AI.",
+  "usage_governor": {
+    "build": [
+      60,
+      70
+    ]
+  },
+  "_note_ak180": "AK-180 build budget cap: build sessions may use each usage window only up to usage_governor.build [5-hour %, weekly %] (read by usage_governor.build_line; check with `python tools/agents/usage_governor.py build`). Everything above it is reserved for the business: posting-critical AI work (the reviewer; the writer's rewrites for posts due within 2 days) runs at P1 and may start up to 90% / 95%."
+}

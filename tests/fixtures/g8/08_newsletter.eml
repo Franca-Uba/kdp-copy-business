@@ -1,0 +1,11 @@
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@mailchimpapp.net;
+       dmarc=pass (p=NONE) header.from=craftnews.example
+From: Craft News <news@craftnews.example>
+List-Unsubscribe: <https://craftnews.example/unsub>
+Subject: This week in crafting
+Date: Thu, 12 Nov 2026 18:30:00 +0000
+Message-ID: <nl1@craftnews.example>
+Content-Type: text/plain; charset=UTF-8
+
+Ten new yarn trends for winter.

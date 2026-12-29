@@ -1,0 +1,10 @@
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@amaz0n-kdp-support.com;
+       dmarc=pass (p=NONE) header.from=amaz0n-kdp-support.com
+From: Amazon KDP Support <help@amaz0n-kdp-support.com>
+Subject: Urgent: verify your KDP payment details
+Date: Thu, 12 Nov 2026 16:30:00 +0000
+Message-ID: <phish@amaz0n-kdp-support.com>
+Content-Type: text/plain; charset=UTF-8
+
+Your royalties are on hold. Log in at http://amaz0n-kdp-support.com/login to verify your bank details.
